@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Print Styles */
+@media print {
+  body * {
+    visibility: hidden; /* Hide everything */
+  }
+  .no-print {
+    display: none !important; /* Hide buttons when printing */
+  }
+  #printable-sale, #printable-sale * {
+    visibility: visible; /* Show only the right panel */
+  }
+  #printable-sale {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 20px;
+  }
+}

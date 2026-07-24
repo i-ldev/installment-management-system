@@ -1,0 +1,13 @@
+{
+  "name": "installment-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN Installment Management System",
+    "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
